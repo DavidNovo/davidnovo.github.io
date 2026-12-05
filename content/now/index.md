@@ -1,11 +1,11 @@
 +++
 title = 'Now'
+description = 'What I am working on at the moment.'
 +++
 
-*Updated: lorem ipsum.*
+- Working on the architecture and security of enterprise Java applications.
+- Building this site and its theme, [hugo-theme-starfield](/about/), one page at a time.
+- Taking Claude Academy's AI Fluency course, and using its 4D Framework to work with AI on this site.
+- Writing it up on the [Blog](/blog/) once there is something worth saying.
 
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-- Sed ut perspiciatis unde omnis iste natus error.
-- Nemo enim ipsam voluptatem quia voluptas sit.
-
-At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.
+*Last updated December 2026.*
