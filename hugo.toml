@@ -1,10 +1,9 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://davidnovo.github.io/'
 locale = 'en-us'
 title = 'David Novogrodsky'
 
-# Use the Starfield theme straight from the folder next to this site (local development).
-# Later this can switch to a git submodule or a Hugo module.
-themesDir = '../'
+# The Starfield theme is a git submodule in themes/hugo-theme-starfield.
+# To work on the theme live, run: hugo server --themesDir ..
 theme = 'hugo-theme-starfield'
 
 # Also publish the blog as a JSON Feed at /feed.json (the theme supplies the template).
@@ -14,6 +13,11 @@ theme = 'hugo-theme-starfield'
 # Class-based code highlighting, so the theme's Tokyo Night styles apply.
 [markup.highlight]
   noClasses = false
+
+# Keep processed images in Hugo's cache folder, which the GitHub Pages workflow saves between builds.
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
 
 # Blog posts are flat files named YYYY-MM-DD-title.md. The date comes from the file name,
 # and the rest of the name becomes the URL: 2026-11-23-my-post.md -> /blog/my-post/

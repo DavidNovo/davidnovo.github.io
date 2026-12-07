@@ -1,0 +1,3 @@
+[submodule "themes/hugo-theme-starfield"]
+	path = themes/hugo-theme-starfield
+	url = https://github.com/DavidNovo/hugo-theme-starfield.git
